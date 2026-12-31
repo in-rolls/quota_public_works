@@ -57,3 +57,7 @@ Rscript --vanilla findings/f001_card_timing/check.R
 ```
 
 The source-only first commit is tagged `upstream_v1`. [PR 1](https://github.com/in-rolls/quota_public_works/pull/1) records the independent reproduction.
+
+### Check outcome tails and spending denominators across all 108 fits
+
+[Eight of 42 spending ratios move by over one baseline standard error after capping the highest 1%. None of the 66 logged counts do.](findings/f012_tails/README.md) · [Issue 24](https://github.com/in-rolls/quota_public_works/issues/24)
