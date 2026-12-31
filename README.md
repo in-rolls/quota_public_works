@@ -61,3 +61,7 @@ The source-only first commit is tagged `upstream_v1`. [PR 1](https://github.com/
 ### UP matching and ambiguity
 
 [UP employment linkage and preclink checks](findings/f015_jaro/README.md) compare four rules using the same election inputs. The pre-election job-card gap remains visible under each.
+
+### Reservation status in the two election sources
+
+[Source comparison and five checked election returns](findings/f016_reservation_sources/README.md) document 93 disagreements in 2010 among 890 councils with the same normalized election name and employment record.
