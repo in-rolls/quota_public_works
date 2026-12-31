@@ -17,6 +17,6 @@ The point estimates are larger for previously reserved councils. The study has l
 
 ## Evidence
 
-[Assignments](results/assignments.csv) · [Differences](results/differences.csv) · [Name comparison](results/name_comparison.csv)
+[Differences](results/differences.csv) · [Winner names and assignments in PR 23](https://github.com/in-rolls/quota_public_works/pull/23)
 
 From the repository root run [the baseline](../../README.md#reproduce) and then `Rscript --vanilla findings/f005_experience/check.R`. The [check](check.R) uses the [pinned sources](../../upstream/rde_2018/manifest.csv) under the [documented reconstruction choices](../../reproduction/README.md).
