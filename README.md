@@ -32,7 +32,7 @@ The first two bear on the causal interpretation of the main result. Next come ex
 
 ### Open questions
 
-[What changes when more council names are linked?](https://github.com/in-rolls/quota_public_works/blob/f006_linkage/findings/f006_linkage/README.md) · [Issue 12](https://github.com/in-rolls/quota_public_works/issues/12) · [PR 13](https://github.com/in-rolls/quota_public_works/pull/13)
+[What changes when more council names are linked?](findings/f006_linkage/README.md) · [Issue 12](https://github.com/in-rolls/quota_public_works/issues/12) · [PR 13](https://github.com/in-rolls/quota_public_works/pull/13)
 
 The Phase I female person-day coefficient ranges from −.041 to +.029 across linkage rules. The positive job-card association survives all three.
 
