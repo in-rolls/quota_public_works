@@ -40,6 +40,10 @@ The Phase I female person-day coefficient ranges from −.041 to +.029 across li
 
 In Phase I unreserved councils, monthly household demand sums to 453 per year against 179 in print. The independent demand outcome counts repeat requests.
 
+### Compare four linkage rules and cap extreme ratios on both samples
+
+[Expanding the name match changes the sign in 21 of 108 fits. Sixteen move by more than one baseline standard error.](findings/f013_matches/README.md) · [Issue 26](https://github.com/in-rolls/quota_public_works/issues/26)
+
 ## Reproduce
 
 Use R with the packages in [versions.txt](reproduction/environment/versions.txt) and curl. From the repository root, run the following commands. The first downloads about 123 MB of public data. Set `QUOTA_SPENDING` to an existing quota_spending checkout to use its files instead. The same hashes are required.
