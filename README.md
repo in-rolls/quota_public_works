@@ -69,3 +69,7 @@ The source-only first commit is tagged `upstream_v1`. [PR 1](https://github.com/
 ### Printed election returns
 
 [Seat categories and row locators in 2005 and 2010](findings/f017_returns/README.md) compare 1,780 records in the shared sample. The printed categories support 181 of the UP panel's 183 disputed flags.
+
+## UP reservation sensitivity
+
+[Recount Dunning disagreements after checking the UP returns](findings/f020_printed_flags/README.md)
