@@ -30,6 +30,10 @@ The first two bear on the causal interpretation of the main result. Next come ex
 | 8 | [How much do small spending denominators matter?](https://github.com/in-rolls/quota_public_works/blob/f008_productivity/findings/f008_productivity/README.md) · [Issue 16](https://github.com/in-rolls/quota_public_works/issues/16) · [PR 17](https://github.com/in-rolls/quota_public_works/pull/17) | Excluding nine low-spending council-years moves the reconstructed Phase II water productivity estimate from +12.07 to +2.09 projects per lakh. |
 | 9 | [Do the published subgroups recover the full sample?](https://github.com/in-rolls/quota_public_works/blob/f009_table_counts/findings/f009_table_counts/README.md) · [Issue 18](https://github.com/in-rolls/quota_public_works/issues/18) · [PR 19](https://github.com/in-rolls/quota_public_works/pull/19) | For Phase I drought-proofing the two groups sum to 7,241 observations. The full column prints 7,214. |
 
+### Simulate wrong links and check the influence of each council
+
+[The Phase I job-card gap survives random link errors. The gap in growth stays close to zero.](findings/f014_swaps/README.md) · [Issue 28](https://github.com/in-rolls/quota_public_works/issues/28)
+
 ### Open questions
 
 [What changes when more council names are linked?](https://github.com/in-rolls/quota_public_works/blob/f006_linkage/findings/f006_linkage/README.md) · [Issue 12](https://github.com/in-rolls/quota_public_works/issues/12) · [PR 13](https://github.com/in-rolls/quota_public_works/pull/13)
