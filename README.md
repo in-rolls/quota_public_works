@@ -36,7 +36,7 @@ The first two bear on the causal interpretation of the main result. Next come ex
 
 The Phase I female person-day coefficient ranges from −.041 to +.029 across linkage rules. The positive job-card association survives all three.
 
-[Can monthly demand recover annual households?](https://github.com/in-rolls/quota_public_works/blob/f010_demand/findings/f010_demand/README.md) · [Issue 20](https://github.com/in-rolls/quota_public_works/issues/20) · [PR 21](https://github.com/in-rolls/quota_public_works/pull/21)
+[Can monthly demand recover annual households?](findings/f010_demand/README.md) · [Issue 20](https://github.com/in-rolls/quota_public_works/issues/20) · [PR 21](https://github.com/in-rolls/quota_public_works/pull/21)
 
 In Phase I unreserved councils, monthly household demand sums to 453 per year against 179 in print. The independent demand outcome counts repeat requests.
 
