@@ -57,3 +57,7 @@ Rscript --vanilla findings/f001_card_timing/check.R
 ```
 
 The source-only first commit is tagged `upstream_v1`. [PR 1](https://github.com/in-rolls/quota_public_works/pull/1) records the independent reproduction.
+
+### UP matching and ambiguity
+
+[UP employment linkage and preclink checks](findings/f015_jaro/README.md) compare four rules using the same election inputs. The pre-election job-card gap remains visible under each.
