@@ -1,0 +1,43 @@
+year,record,gp,serial,local,printed,number,evidence
+2010,21892,1103,139,44,139,45,within-block position replaces printed number
+2010,21911,1107,155,60,155,61,within-block position replaces printed number
+2010,21901,1108,145,50,145,51,within-block position replaces printed number
+2010,21881,1118,128,33,128,34,within-block position replaces printed number
+2010,21909,1127,153,58,153,59,within-block position replaces printed number
+2010,21877,1132,124,29,124,30,within-block position replaces printed number
+2010,21904,1136,148,53,148,54,within-block position replaces printed number
+2010,21882,1140,129,34,129,35,within-block position replaces printed number
+2010,21908,1143,152,57,152,58,within-block position replaces printed number
+2010,21893,1144,140,45,140,46,within-block position replaces printed number
+2010,21898,1154,142,47,142,48,within-block position replaces printed number
+2010,22961,1340,783,46,783,48,within-block position replaces printed number
+2010,22958,1341,780,43,780,45,within-block position replaces printed number
+2010,22962,1344,784,47,784,49,within-block position replaces printed number
+2010,22959,1346,781,44,781,46,within-block position replaces printed number
+2010,22953,1357,776,39,776,40,within-block position replaces printed number
+2010,22960,1381,782,45,782,47,within-block position replaces printed number
+2005,35260,805,945,1,944,1,in first CSV
+2005,35261,807,946,2,945,2,repeated serial in district
+2005,20935,1103,139,44,139,45,in first CSV
+2005,20941,1108,145,50,145,51,in first CSV
+2005,20924,1118,128,33,128,34,in first CSV
+2005,20944,1136,148,53,148,54,in first CSV
+2005,20925,1140,129,34,129,35,in first CSV
+2005,20936,1144,140,45,140,46,in first CSV
+2005,20938,1154,142,47,142,48,in first CSV
+2005,21143,1757,6,6,9,9,repeated serial in district
+2005,27932,2572,783,1,782,1,in first CSV
+2005,27937,2573,788,6,787,6,in first CSV
+2005,27939,2592,790,8,789,8,repeated serial in district
+2005,27934,2594,785,3,784,3,in first CSV
+2005,27779,2773,638,11,637,11,in first CSV
+2005,27780,2783,639,12,638,12,in first CSV
+2005,36999,4284,188,187,187,4,repeated serial in district
+2005,38784,5108,479,73,495,72,repeated serial in district
+2005,38771,5121,479,61,484,61,repeated serial in district
+2005,38776,5132,479,66,489,66,repeated serial in district
+2005,38769,5144,479,59,482,59,repeated serial in district
+2005,38774,5149,479,64,487,64,repeated serial in district
+2005,38794,5170,479,83,505,82,repeated serial in district
+2005,34281,729,6,6,9,9,repeated serial in district
+2005,20920,1132,124,29,124,30,in first CSV
