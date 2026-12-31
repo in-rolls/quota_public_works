@@ -1,0 +1,11 @@
+R version 4.6.0 (2026-04-24)
+arrow 25.0.0
+dplyr 1.2.1
+digest 0.6.39
+fixest 0.14.2
+haven 2.5.5
+plm 2.6.7
+stringdist 0.9.17
+tidyr 1.3.2
+vctrs 0.7.3
+Deterministic, no random draws.
